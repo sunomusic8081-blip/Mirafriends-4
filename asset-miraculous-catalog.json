@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Barkk",
+    "slug": "barkk",
+    "image": "/asset-kwami-barkk.png",
+    "wallpaper": "/asset-kwami-barkk-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-barkk-decor-1.jpg",
+      "/asset-kwami-barkk-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-dog.png",
+    "classicImage": "/asset-kwami-classic-dog.png"
+  },
+  {
+    "name": "Daizzi",
+    "slug": "daizzi",
+    "image": "/asset-kwami-daizzi.png",
+    "wallpaper": "/asset-kwami-daizzi-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-daizzi-decor-1.jpg",
+      "/asset-kwami-daizzi-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-pig.png",
+    "classicImage": "/asset-kwami-classic-pig.png"
+  },
+  {
+    "name": "Duusu",
+    "slug": "duusu",
+    "image": "/asset-kwami-duusu.png",
+    "wallpaper": "/asset-kwami-duusu-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-duusu-decor-1.jpg",
+      "/asset-kwami-duusu-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-peacock.png",
+    "classicImage": "/asset-kwami-classic-peacock.png"
+  },
+  {
+    "name": "Fluff",
+    "slug": "fluff",
+    "image": "/asset-kwami-fluff.png",
+    "wallpaper": "/asset-kwami-fluff-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-fluff-decor-1.jpg",
+      "/asset-kwami-fluff-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-rabbit.png",
+    "classicImage": "/asset-kwami-classic-rabbit.png"
+  },
+  {
+    "name": "Kaalki",
+    "slug": "kaalki",
+    "image": "/asset-kwami-kaalki.png",
+    "wallpaper": "/asset-kwami-kaalki-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-kaalki-decor-1.jpg",
+      "/asset-kwami-kaalki-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-horse.png",
+    "classicImage": "/asset-kwami-classic-horse.png"
+  },
+  {
+    "name": "Longg",
+    "slug": "longg",
+    "image": "/asset-kwami-longg.png",
+    "wallpaper": "/asset-kwami-longg-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-longg-decor-1.jpg",
+      "/asset-kwami-longg-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-dragon.png",
+    "classicImage": "/asset-kwami-classic-dragon.png"
+  },
+  {
+    "name": "Mullo",
+    "slug": "mullo",
+    "image": "/asset-kwami-mullo.png",
+    "wallpaper": "/asset-kwami-mullo-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-mullo-decor-1.jpg",
+      "/asset-kwami-mullo-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-mouse.png",
+    "classicImage": "/asset-kwami-classic-mouse.png"
+  },
+  {
+    "name": "Nooroo",
+    "slug": "nooroo",
+    "image": "/asset-kwami-nooroo.png",
+    "wallpaper": "/asset-kwami-nooroo-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-nooroo-decor-1.jpg",
+      "/asset-kwami-nooroo-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-butterfly.png",
+    "classicImage": "/asset-kwami-classic-butterfly.png"
+  },
+  {
+    "name": "Orikko",
+    "slug": "orikko",
+    "image": "/asset-kwami-orikko.png",
+    "wallpaper": "/asset-kwami-orikko-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-orikko-decor-1.jpg",
+      "/asset-kwami-orikko-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-rooster.png",
+    "classicImage": "/asset-kwami-classic-rooster.png"
+  },
+  {
+    "name": "Plagg",
+    "slug": "plagg",
+    "image": "/asset-kwami-plagg.png",
+    "wallpaper": "/asset-kwami-plagg-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-plagg-decor-1.jpg",
+      "/asset-kwami-plagg-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-cat.png",
+    "classicImage": "/asset-kwami-classic-cat.png"
+  },
+  {
+    "name": "Pollen",
+    "slug": "pollen",
+    "image": "/asset-kwami-pollen.png",
+    "wallpaper": "/asset-kwami-pollen-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-pollen-decor-1.jpg",
+      "/asset-kwami-pollen-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-bee.png",
+    "classicImage": "/asset-kwami-classic-bee.png"
+  },
+  {
+    "name": "Roaar",
+    "slug": "roaar",
+    "image": "/asset-kwami-roaar.png",
+    "wallpaper": "/asset-kwami-roaar-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-roaar-decor-1.jpg",
+      "/asset-kwami-roaar-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-tiger.png",
+    "classicImage": "/asset-kwami-classic-tiger.png"
+  },
+  {
+    "name": "Sass",
+    "slug": "sass",
+    "image": "/asset-kwami-sass.png",
+    "wallpaper": "/asset-kwami-sass-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-sass-decor-1.jpg",
+      "/asset-kwami-sass-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-snake.png",
+    "classicImage": "/asset-kwami-classic-snake.png"
+  },
+  {
+    "name": "Stompp",
+    "slug": "stompp",
+    "image": "/asset-kwami-stompp.png",
+    "wallpaper": "/asset-kwami-stompp-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-stompp-decor-1.jpg",
+      "/asset-kwami-stompp-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-ox.png",
+    "classicImage": "/asset-kwami-classic-ox.png"
+  },
+  {
+    "name": "Tikki",
+    "slug": "tikki",
+    "image": "/asset-kwami-tikki.png",
+    "wallpaper": "/asset-kwami-tikki-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-tikki-decor-1.jpg",
+      "/asset-kwami-tikki-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-ladybug.png",
+    "classicImage": "/asset-kwami-classic-ladybug.png"
+  },
+  {
+    "name": "Trixx",
+    "slug": "trixx",
+    "image": "/asset-kwami-trixx.png",
+    "wallpaper": "/asset-kwami-trixx-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-trixx-decor-1.jpg",
+      "/asset-kwami-trixx-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-fox.png",
+    "classicImage": "/asset-kwami-classic-fox.png"
+  },
+  {
+    "name": "Wayzz",
+    "slug": "wayzz",
+    "image": "/asset-kwami-wayzz.png",
+    "wallpaper": "/asset-kwami-wayzz-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-wayzz-decor-1.jpg",
+      "/asset-kwami-wayzz-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-turtle.png",
+    "classicImage": "/asset-kwami-classic-turtle.png"
+  },
+  {
+    "name": "Xuppu",
+    "slug": "xuppu",
+    "image": "/asset-kwami-xuppu.png",
+    "wallpaper": "/asset-kwami-xuppu-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-xuppu-decor-1.jpg",
+      "/asset-kwami-xuppu-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-monkey.png",
+    "classicImage": "/asset-kwami-classic-monkey.png"
+  },
+  {
+    "name": "Ziggy",
+    "slug": "ziggy",
+    "image": "/asset-kwami-ziggy.png",
+    "wallpaper": "/asset-kwami-ziggy-wallpaper.jpg",
+    "decorations": [
+      "/asset-kwami-ziggy-decor-1.jpg",
+      "/asset-kwami-ziggy-decor-2.jpg"
+    ],
+    "sigil": "/asset-sigil-goat.png",
+    "classicImage": "/asset-kwami-classic-goat.png"
+  }
+]
