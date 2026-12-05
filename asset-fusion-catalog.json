@@ -1,0 +1,377 @@
+[
+  {
+    "name": "bug noir",
+    "slug": "bug-noir",
+    "wallpaper": "/asset-fusion-bug-noir-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-bug-noir-decor-1.jpg",
+      "/asset-fusion-bug-noir-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1308
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          564,
+          645
+        ]
+      ]
+    }
+  },
+  {
+    "name": "bunny bug",
+    "slug": "bunny-bug",
+    "wallpaper": "/asset-fusion-bunny-bug-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-bunny-bug-decor-1.jpg",
+      "/asset-fusion-bunny-bug-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1307
+      ],
+      "decorations": [
+        [
+          736,
+          761
+        ],
+        [
+          736,
+          785
+        ]
+      ]
+    }
+  },
+  {
+    "name": "bunny noir",
+    "slug": "bunny-noir",
+    "wallpaper": "/asset-fusion-bunny-noir-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-bunny-noir-decor-1.jpg",
+      "/asset-fusion-bunny-noir-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1308
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          735,
+          731
+        ]
+      ]
+    }
+  },
+  {
+    "name": "crisalysmonkey",
+    "slug": "crisalysmonkey",
+    "wallpaper": "/asset-fusion-crisalysmonkey-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-crisalysmonkey-decor-1.jpg",
+      "/asset-fusion-crisalysmonkey-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1308
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          735,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "name": "dragon bug",
+    "slug": "dragon-bug",
+    "wallpaper": "/asset-fusion-dragon-bug-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-dragon-bug-decor-1.jpg",
+      "/asset-fusion-dragon-bug-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        675,
+        1200
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          505,
+          465
+        ]
+      ]
+    }
+  },
+  {
+    "name": "ladybee",
+    "slug": "ladybee",
+    "wallpaper": "/asset-fusion-ladybee-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-ladybee-decor-1.jpg",
+      "/asset-fusion-ladybee-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        675,
+        1200
+      ],
+      "decorations": [
+        [
+          735,
+          736
+        ],
+        [
+          735,
+          726
+        ]
+      ]
+    }
+  },
+  {
+    "name": "ladyfly",
+    "slug": "ladyfly",
+    "wallpaper": "/asset-fusion-ladyfly-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-ladyfly-decor-1.jpg",
+      "/asset-fusion-ladyfly-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        720,
+        1280
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          544,
+          543
+        ]
+      ]
+    }
+  },
+  {
+    "name": "multi noir",
+    "slug": "multi-noir",
+    "wallpaper": "/asset-fusion-multi-noir-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-multi-noir-decor-1.jpg",
+      "/asset-fusion-multi-noir-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        604,
+        1080
+      ],
+      "decorations": [
+        [
+          720,
+          720
+        ],
+        [
+          736,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "name": "multibug",
+    "slug": "multibug",
+    "wallpaper": "/asset-fusion-multibug-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-multibug-decor-1.jpg",
+      "/asset-fusion-multibug-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        606,
+        1080
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          735,
+          734
+        ]
+      ]
+    }
+  },
+  {
+    "name": "multifox",
+    "slug": "multifox",
+    "wallpaper": "/asset-fusion-multifox-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-multifox-decor-1.jpg",
+      "/asset-fusion-multifox-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        488,
+        720
+      ],
+      "decorations": [
+        [
+          720,
+          720
+        ],
+        [
+          735,
+          781
+        ]
+      ]
+    }
+  },
+  {
+    "name": "pegabug",
+    "slug": "pegabug",
+    "wallpaper": "/asset-fusion-pegabug-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-pegabug-decor-1.jpg",
+      "/asset-fusion-pegabug-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        400,
+        700
+      ],
+      "decorations": [
+        [
+          735,
+          736
+        ],
+        [
+          720,
+          717
+        ]
+      ]
+    }
+  },
+  {
+    "name": "renabug",
+    "slug": "renabug",
+    "wallpaper": "/asset-fusion-renabug-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-renabug-decor-1.jpg",
+      "/asset-fusion-renabug-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1104
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          736,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "name": "shadow moth",
+    "slug": "shadow-moth",
+    "wallpaper": "/asset-fusion-shadow-moth-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-shadow-moth-decor-1.jpg",
+      "/asset-fusion-shadow-moth-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1308
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          700,
+          700
+        ]
+      ]
+    }
+  },
+  {
+    "name": "shadow noir",
+    "slug": "shadow-noir",
+    "wallpaper": "/asset-fusion-shadow-noir-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-shadow-noir-decor-1.jpg",
+      "/asset-fusion-shadow-noir-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        730,
+        1095
+      ],
+      "decorations": [
+        [
+          736,
+          698
+        ],
+        [
+          564,
+          645
+        ]
+      ]
+    }
+  },
+  {
+    "name": "snake bug",
+    "slug": "snake-bug",
+    "wallpaper": "/asset-fusion-snake-bug-wallpaper.jpg",
+    "decorations": [
+      "/asset-fusion-snake-bug-decor-1.jpg",
+      "/asset-fusion-snake-bug-decor-2.jpg"
+    ],
+    "source_dimensions": {
+      "wallpaper": [
+        736,
+        1308
+      ],
+      "decorations": [
+        [
+          736,
+          736
+        ],
+        [
+          634,
+          592
+        ]
+      ]
+    }
+  }
+]
